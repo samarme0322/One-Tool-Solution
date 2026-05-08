@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-multipart
+pandas
+openpyxl
+numpy
+scikit-learn
+langchain
+langchain-community
+ollama
+python-json-logger
+httpx
